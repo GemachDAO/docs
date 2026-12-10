@@ -5,11 +5,11 @@
 
 
 
-## Watch (23 sec)
+## Watch (41 sec)
 
-Bridge on GDEX Pro — send and receive across chains.
+Bridge on GDEX: Native mode and Move USDC. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/1cYG_j50aBcvR7j67riTRd798AZsCaOpL/preview" %}
+{% embed url="https://drive.google.com/file/d/1lQ5pJicuiWNAJVb40gkqWbtIcDrPozrD/preview" %}
 
 
 ## Bridge Functionality

@@ -4,6 +4,12 @@
 **Updated December 2026.** Portfolio now opens on your **Unified USDC Balance** with a per-network breakdown, shows USD values with a wallet balance breakdown, and marks values that cannot be priced as unknown. Holdings on retired networks appear under **Assets on retired networks**. See [Funds](funds.md).
 {% endhint %}
 
+## Watch (48 sec)
+
+Portfolio and the Activity Center. Recorded December 2026.
+
+{% embed url="https://drive.google.com/file/d/1Tca0dgKzSwM7OLd2j8MfM8Wf7QIwmfSM/preview" %}
+
 Portfolio Feature\
 The Portfolio feature on GDEX.pro allows you to view and manage all your cryptocurrency assets in one place, providing detailed information about your holdings and transaction history.
 

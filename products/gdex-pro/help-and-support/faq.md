@@ -48,7 +48,7 @@ Copy Trading (on Solana, plus HyperLiquid copy trading) allows you to automatica
 
 #### Are there fees for using GDEX.pro?
 
-Fees depend on the trade route and market. For token trades, review the quote and fee details in the trade panel before submitting; network and priority fees may apply separately. USDC bridge estimates show the provider fee and any gas top-up. Card and bank purchases are handled by Meld, which shows its own fees and limits before you pay.
+GDEX charges 1% per on-chain token swap. Network gas and priority fees are separate. Review the quote and fee details in the trade panel before submitting. USDC bridge estimates show the provider fee and any gas top-up. Card and bank purchases are handled by Meld, which shows its own fees and limits before you pay.
 
 #### How do I buy cryptocurrency on GDEX.pro?
 

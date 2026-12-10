@@ -7,26 +7,32 @@
 
 Play these right on the page:
 
-### Buy with Apple Pay
-{% embed url="https://drive.google.com/file/d/1B3fmh1wJ8fyO3tHRWdsYTI3fbXFbTbY6/preview" %}
+### Getting around
+{% embed url="https://drive.google.com/file/d/1Ak_Te_3E5cUxfnr91MHSltaCnBQVBo_A/preview" %}
 
-### Hyperliquid / leverage
-{% embed url="https://drive.google.com/file/d/1-2adUtQA07lTekqVz6lOoHwct5B7ojjs/preview" %}
+### Add funds
+{% embed url="https://drive.google.com/file/d/1YKl5XaT-e8pjgFPVTthrLU3ofUwP0Lz-/preview" %}
+
+### Portfolio and Activity
+{% embed url="https://drive.google.com/file/d/1Tca0dgKzSwM7OLd2j8MfM8Wf7QIwmfSM/preview" %}
+
+### Perpetuals
+{% embed url="https://drive.google.com/file/d/12Tv4pXdwcPqa8RppVcnpUmqJRS_NOGJq/preview" %}
 
 ### Trenches
-{% embed url="https://drive.google.com/file/d/15XiQ1qsl_elmVvnL2MkCiGB7tWQQgNXa/preview" %}
+{% embed url="https://drive.google.com/file/d/1hpZKq4XZNoPJk5nl6VtRqoCjW8ltYZxo/preview" %}
 
 ### XStocks
-{% embed url="https://drive.google.com/file/d/1Z4R6PWN2-lfn_cOhHZBxp0hfOVngg3a2/preview" %}
+{% embed url="https://drive.google.com/file/d/1kGE7ug7F1tCBxc54Ok0lhZpR3VXx_JNL/preview" %}
 
 ### Bridge
-{% embed url="https://drive.google.com/file/d/1cYG_j50aBcvR7j67riTRd798AZsCaOpL/preview" %}
+{% embed url="https://drive.google.com/file/d/1lQ5pJicuiWNAJVb40gkqWbtIcDrPozrD/preview" %}
 
 ### Copy Trade
-{% embed url="https://drive.google.com/file/d/1U6eC3IZd3-P_QqFQhIl9Lgf0BU5KFcQt/preview" %}
+{% embed url="https://drive.google.com/file/d/1L_5pXK5KIvYbDAyf0NIfS-5OYiwu91rs/preview" %}
 
 ### Outcomes
-{% embed url="https://drive.google.com/file/d/1mEchp_Z6jU6V4QI1eHvcybjJb3S-x9Hs/preview" %}
+{% embed url="https://drive.google.com/file/d/1KW-EeHu9WPhGNoHMNnYv8hz7Cnq18hMQ/preview" %}
 
 
 ## Step 1: Visit GDex Pro

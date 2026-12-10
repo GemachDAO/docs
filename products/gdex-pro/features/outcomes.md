@@ -34,8 +34,8 @@ Sign in and fund your Hyperliquid balance first (see [Funds](funds.md)). When yo
 
 Outcome trading is not available in Utah or Vietnam. Markets can still be viewed there.
 
-## Watch (20 sec)
+## Watch (56 sec)
 
-Recorded before the November 2026 redesign; the layout has since changed.
+Outcomes after the November 2026 redesign. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/1mEchp_Z6jU6V4QI1eHvcybjJb3S-x9Hs/preview" %}
+{% embed url="https://drive.google.com/file/d/1KW-EeHu9WPhGNoHMNnYv8hz7Cnq18hMQ/preview" %}
