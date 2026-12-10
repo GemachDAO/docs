@@ -25,7 +25,7 @@ Think of it this way: your balance is on the blockchain ledger (visible to every
 
 | Type | Examples | Best for |
 |------|----------|----------|
-| **Social login (Web3Auth)** | Google, Apple sign-in | Beginners — no seed phrase needed |
+| **Account sign-in (custodial)** | Sign in with Google on GDex Pro | Beginners — no seed phrase to manage |
 | **Browser extension** | MetaMask, Phantom | Regular DeFi users |
 | **Mobile wallet** | Trust Wallet, Phantom mobile | On-the-go trading |
 | **Hardware wallet** | Ledger, Trezor | Large holdings, maximum security |
@@ -34,27 +34,22 @@ Think of it this way: your balance is on the blockchain ledger (visible to every
 
 You've probably heard this phrase. It means: **if you don't control the private key, you don't truly own the crypto.** When you hold tokens on a centralized exchange (like Coinbase or Binance), the exchange holds the keys — meaning they control your funds.
 
-Self-custody — holding your own keys through a wallet you control — is a core principle of Gemach and the broader DeFi philosophy. It's what gives you true financial sovereignty.
+Self-custody — holding your own keys through a wallet you control — is a core principle of DeFi. Within Gemach, GLend, GVault and GLoans are used from your own wallet. GDex Pro is different: it trades from a custodial wallet tied to your account, as explained below.
 
 {% hint style="warning" %}
 **Never share your private key or seed phrase with anyone — ever.** No legitimate platform, support team, or person will ever ask for it. Anyone who does is trying to steal your funds. Write your seed phrase down on paper and store it somewhere safe offline — not in a screenshot, email, or cloud note.
 {% endhint %}
 
-## The easy option for beginners: Web3Auth on GDex Pro
+## The easy option for beginners: sign in with Google on GDex Pro
 
-Self-custody is important — but we also know that managing seed phrases can feel daunting for new users. That's why GDex Pro integrates **Web3Auth**, which lets you:
+Managing seed phrases can feel daunting for new users. On GDex Pro you can:
 
-1. Sign in with your **Google or Apple account**
-2. GDex Pro automatically creates a crypto wallet for you
-3. Your wallet's private key is secured using advanced cryptography — split across multiple parties so that no single point of failure exists
-4. You access your wallet just like any other app — with your social login
+1. Choose **Sign in with Google**
+2. GDex Pro opens a trading wallet for your account
+3. Add funds, then trade
 
-This gives you the benefits of self-custody (you control your funds) with the simplicity of a traditional app login.
-
-<!-- Screenshot: The GDex Pro wallet connection screen showing the "Connect Wallet" button and Web3Auth social login options (Google, Apple) -->
-
-{% hint style="success" %}
-**Recommended for beginners:** Use Web3Auth on GDex Pro. Sign in with Google or Apple, and your wallet is created automatically — no seed phrase to worry about on day one. You can always export your keys and take full self-custody later when you're ready.
+{% hint style="info" %}
+**Know what this means for custody.** GDEX uses custodial trading wallets associated with your account. Deposits and trades use those wallets; connecting an external wallet to sign in does not mean your trading funds stay in that external wallet. It is the simple option, not the self-custody option. Keep only what you intend to trade there, and protect your Google account with a strong password and two-factor authentication.
 {% endhint %}
 
 ## For existing crypto users

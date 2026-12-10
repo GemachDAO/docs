@@ -18,9 +18,9 @@ Find new token pairs in real-time with comprehensive information about liquidity
 
 Track all your crypto assets in one place with detailed performance metrics and transaction history. The Portfolio feature gives you a clear overview of your investments and their performance over time.
 
-#### Memescope
+#### Trenches
 
-Access customized real-time feeds of new tokens matching your selected preset filters. Memescope helps you stay on top of the latest trends and opportunities in the meme coin space.
+Access customized real-time feeds of new tokens matching your selected preset filters. Trenches (formerly Memescope) helps you stay on top of the latest trends and opportunities in the meme coin space.
 
 #### Bubble Map
 
@@ -38,13 +38,17 @@ Automatically replicate the trading strategies of successful traders on the plat
 
 GDEX.pro embraces modern Web3 technologies to provide a seamless user experience:
 
-#### Web3Auth Integration
+#### Sign-in
 
-Connect to the platform using familiar authentication methods while maintaining control of your crypto assets. Web3Auth simplifies the onboarding process for new users while ensuring security.
+Sign in with Google, or connect an EVM, Solana or Sui wallet. GDEX uses custodial trading wallets associated with your account. Deposits and trades use those wallets; connecting an external wallet to sign in does not mean your trading funds stay in that external wallet. See [Signing In](integrations/web3auth-integration.md).
 
-#### Apple Pay Support
+#### Card and bank purchases
 
-Purchase cryptocurrency directly using Apple Pay for a familiar and convenient payment experience. This integration makes it easier than ever to enter the crypto space.
+Buy crypto with a card or bank payment through Meld, the payment provider, from the **Add funds** sheet. Fees, limits and delivery time are shown by the provider before you pay.
+
+#### Unified USDC and the Activity Center
+
+See your USDC across networks as one balance, trade with it from any supported network, and follow every deposit, bridge and pending order in one place. See [Funds](features/funds.md) and [What's New](whats-new.md).
 
 ### Who This Documentation Is For
 
@@ -60,7 +64,7 @@ This documentation is organized into several sections:
 
 1. **Getting Started**: Learn how to create an account, connect your wallet, and navigate the interface
 2. **Features**: Detailed guides for each major feature of GDEX.pro
-3. **Integrations**: Information about Web3Auth and Apple Pay integration
+3. **Integrations**: Signing in, and buying crypto with a card
 4. **FAQ**: Answers to commonly asked questions
 5. **Troubleshooting**: Solutions to common issues you might encounter
 

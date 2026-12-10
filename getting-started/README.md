@@ -12,7 +12,7 @@ GDex Pro is a powerful decentralized trading platform — but we know that phras
 
 ## Good news: you don't need to understand everything to get started
 
-GDex Pro supports **Web3Auth**, which lets you sign in with your existing **Google or Apple account** and creates a crypto wallet for you automatically. No confusing seed phrases, no browser extensions to install — just sign in and go. We'll explain how in the step-by-step walkthrough below.
+GDex Pro lets you **sign in with your existing Google account**, or connect a wallet you already have. No seed phrase to set up and no browser extension to install — just sign in, add funds and go. We'll explain how in the step-by-step walkthrough below.
 
 ## Your learning path
 

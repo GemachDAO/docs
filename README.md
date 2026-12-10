@@ -1,10 +1,10 @@
 ---
-description: Gemach is an agent-first DeFi super app — trade, lend, invest, and automate across 12 networks (11 spot + HyperLiquid perps) without giving up your keys.
+description: Gemach is an agent-first DeFi super app — trade, lend, invest, and automate across Solana, Ethereum and the major L2s, plus HyperLiquid perps.
 ---
 
 # 📈 What is Gemach?
 
-Gemach is a community-governed DAO building the most complete self-custodial DeFi super app in 2026. Every product — from the multi-chain trading terminal to autonomous AI agents — is designed around one principle: you keep your keys, you keep your assets.
+Gemach is a community-governed DAO building an agent-first DeFi super app: a multi-chain trading terminal, autonomous AI agents, and on-chain lending and vault products. Custody differs by product: GDex Pro and the agent tools use GDEX-managed trading wallets, while GLend, GVault and GLoans are used from your own wallet.
 
 ---
 
@@ -26,22 +26,20 @@ Gemach is a community-governed DAO building the most complete self-custodial DeF
 
 ## Supported Networks
 
-Gemach products span 12 networks (11 spot + HyperLiquid perps) through a unified interface:
+GDex Pro is live on seven spot networks plus HyperLiquid:
 
 | Chain | Category |
 |---|---|
 | Solana | L1 |
 | Ethereum | L1 |
-| BNB Chain | L1 |
+| BNB Smart Chain | L1 |
 | Base | L2 (Ethereum) |
 | Arbitrum | L2 (Ethereum) |
 | Optimism | L2 (Ethereum) |
-| Sui | L1 |
-| Sonic | L1 |
-| Berachain | L1 |
-| Fraxtal | L2 (Ethereum) |
-| Nibiru | L1 |
-| HyperLiquid | L1 (perps) |
+| Robinhood Chain | L2 (Ethereum) |
+| HyperLiquid | L1 (perps and outcomes) |
+
+Sonic, Fraxtal, Sui, Nibiru and Berachain are retired on GDex Pro: you can still sell and withdraw there, but new purchases and deposits are disabled. See [What's New](products/gdex-pro/whats-new.md).
 
 ---
 
@@ -50,7 +48,7 @@ Gemach products span 12 networks (11 spot + HyperLiquid perps) through a unified
 New to Gemach? The fastest path to your first on-chain trade:
 
 1. **[Getting Started Guide](getting-started/README.md)** — crypto basics, wallets, and DeFi explained for beginners
-2. **[GDex Pro](products/gdex-pro/README.md)** — open [gdex.pro](https://gdex.pro), sign in with Google via Web3Auth, and make your first trade in under two minutes
+2. **[GDex Pro](products/gdex-pro/README.md)** — open [gdex.pro](https://gdex.pro), sign in with Google or connect a wallet, add funds, and make your first trade
 3. **[Agent Skills](products/agent-skills/README.md)** — install the GDEX skills into Claude, Cursor, or any MCP agent and trade by describing what you want
 
 ---

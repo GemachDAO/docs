@@ -11,6 +11,10 @@ Buy crypto with Apple Pay on GDEX Pro.
 {% embed url="https://drive.google.com/file/d/1B3fmh1wJ8fyO3tHRWdsYTI3fbXFbTbY6/preview" %}
 
 
+{% hint style="warning" %}
+**Updated December 2026.** Card and bank purchases now start from **Funds → Add funds** and continue on Meld, the payment provider. The payment methods offered (including Apple Pay where available), fees, limits, delivery time and any verification are set by the provider and shown at checkout. Where the steps below differ from what you see in the app, follow the app. See [Funds](../features/funds.md).
+{% endhint %}
+
 ## Apple Pay Integration
 
 GDEX.pro's Apple Pay integration allows you to purchase cryptocurrency directly using your Apple Pay account, providing a familiar and convenient payment method that simplifies the crypto buying process.
