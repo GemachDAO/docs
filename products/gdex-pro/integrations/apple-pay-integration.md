@@ -4,11 +4,11 @@
 
 
 
-## Watch (63 sec)
+## Watch (51 sec)
 
-Buy crypto with Apple Pay on GDEX Pro.
+Add funds on GDEX: card, bank, crypto transfer, bridge, or moving funds you already hold. Card and bank payments continue on Meld. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/1B3fmh1wJ8fyO3tHRWdsYTI3fbXFbTbY6/preview" %}
+{% embed url="https://drive.google.com/file/d/1Pf5N1gkbesdvnOR6iXOfQT0B5qSoyaSz/preview" %}
 
 
 {% hint style="warning" %}

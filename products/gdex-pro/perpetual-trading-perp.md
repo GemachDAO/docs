@@ -10,11 +10,11 @@ Perpetual futures and leverage carry a high risk of loss. Copy trading does not 
 
 <figure><img src="../../.gitbook/assets/gdex-perp.png" alt="The perpetual futures trading screen on GDEX Pro"><figcaption><p>Hyperliquid perpetual futures on GDEX Pro</p></figcaption></figure>
 
-## Watch (62 sec)
+## Watch (64 sec)
 
-Hyperliquid perps — long/short, leverage, TP/SL.
+Perpetuals on GDEX: pick a market, set leverage, place an order with take profit and stop loss. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/1-2adUtQA07lTekqVz6lOoHwct5B7ojjs/preview" %}
+{% embed url="https://drive.google.com/file/d/1iBWLsjqoN6SmBfU_Y3g7lUllkIjhSHq1/preview" %}
 
 
 

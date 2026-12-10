@@ -6,6 +6,16 @@ The **Funds** menu holds everything about getting money into GDEX, moving it bet
 GDEX uses custodial trading wallets associated with your account. Deposits and trades use those wallets. Always check the selected network and the deposit address before you send funds.
 {% endhint %}
 
+## Watch
+
+Add funds (51 sec):
+
+{% embed url="https://drive.google.com/file/d/1Pf5N1gkbesdvnOR6iXOfQT0B5qSoyaSz/preview" %}
+
+Portfolio and Activity (48 sec):
+
+{% embed url="https://drive.google.com/file/d/1YePgQWnd4ZaC-GWeC-Zi7b8LfTd81T2D/preview" %}
+
 ## Unified USDC
 
 GDEX treats your USDC on every supported network as one balance.

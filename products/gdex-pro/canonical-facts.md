@@ -65,7 +65,7 @@ view-only in Utah. Outcome trading is view-only in Utah and Vietnam (`src/hooks/
 
 ## Fees and KYC
 
-- **Token trades:** fees depend on the route and market. The quote and fee details are shown in the trade panel before submitting. The previously published figure was approximately **1%** per on-chain swap (founder-confirmed); gdex.pro itself no longer states a single rate, so quote the in-app figure when precision matters.
+- **Token trades:** GDEX charges **1%** per on-chain swap (back-end `swapFeeBips: 100`, checked 2026-12-10; founder-confirmed). Network gas, priority fees and any route or bridge costs are separate. The quote and fee details are shown in the trade panel before submitting.
 - **USDC bridge / Move USDC:** the estimate shows the provider fee and any gas top-up before confirming. Receiving USDC by crypto transfer costs 0 USDC on the GDEX side.
 - **Card / bank on-ramp:** handled by Meld, a third-party provider. Fees, limits, delivery time and any verification are set and shown by the provider at checkout. Do not quote a fixed percentage, minimum or KYC position for it.
 - **Signing up to trade:** no identity verification is asked for by GDEX at sign-in.

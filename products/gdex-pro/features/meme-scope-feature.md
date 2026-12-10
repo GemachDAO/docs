@@ -5,11 +5,11 @@ navigation; earlier documentation called it Meme Scope.
 
 <figure><img src="../../../.gitbook/assets/gdex-trenches.png" alt="The Trenches board on GDEX Pro with the New, Almost Bonded and Migrated columns"><figcaption><p>Trenches — New, Almost Bonded and Migrated feeds, each row with quick-buy amounts</p></figcaption></figure>
 
-## Watch (31 sec)
+## Watch (43 sec)
 
-Trenches — New / Almost Bonded / Migrated feeds.
+Trenches: New, Almost Bonded and Migrated feeds, with Quick Buy. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/15XiQ1qsl_elmVvnL2MkCiGB7tWQQgNXa/preview" %}
+{% embed url="https://drive.google.com/file/d/1CpF3gyes5TmXCTMTBSJ8HT8i3HN0vYWq/preview" %}
 
 ## How Trenches works
 

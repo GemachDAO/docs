@@ -8,6 +8,10 @@ The biggest stretch of releases since launch. If you have not opened GDEX in a f
 
 <figure><img src="../../.gitbook/assets/gdex-discover.png" alt="GDEX with the new Trade, Portfolio, Copy, Funds and More navigation"><figcaption><p>The new navigation: Trade, Portfolio, Copy, Funds, More</p></figcaption></figure>
 
+### Watch: getting around (49 sec)
+
+{% embed url="https://drive.google.com/file/d/1jQJ6L0UTrj_VSJDN6BLzlHQ3287ARstr/preview" %}
+
 ### Unified USDC
 
 Your USDC on every supported network now shows as **one balance**, with a per-network breakdown in Portfolio.
