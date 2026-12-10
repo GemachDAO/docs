@@ -8,7 +8,7 @@
 
 Portfolio and the Activity Center. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/1Tca0dgKzSwM7OLd2j8MfM8Wf7QIwmfSM/preview" %}
+{% embed url="https://drive.google.com/file/d/1YePgQWnd4ZaC-GWeC-Zi7b8LfTd81T2D/preview" %}
 
 Portfolio Feature\
 The Portfolio feature on GDEX.pro allows you to view and manage all your cryptocurrency assets in one place, providing detailed information about your holdings and transaction history.

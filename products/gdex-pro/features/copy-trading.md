@@ -11,6 +11,6 @@ Perpetual futures and leverage carry a high risk of loss. Copy trading does not 
 
 Copy trading: top traders and the setup form. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/1L_5pXK5KIvYbDAyf0NIfS-5OYiwu91rs/preview" %}
+{% embed url="https://drive.google.com/file/d/13BquCrhgQ8FAd02B6FXFoh1EguLtti4B/preview" %}
 
 

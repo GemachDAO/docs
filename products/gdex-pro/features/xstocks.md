@@ -7,7 +7,7 @@
 
 xStocks: the tokenized stock list, Quick Buy and filters. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/1kGE7ug7F1tCBxc54Ok0lhZpR3VXx_JNL/preview" %}
+{% embed url="https://drive.google.com/file/d/1a_mSpTMjNqJRguucDTFpCgWblVtj7xY1/preview" %}
 
 
 XStocks on GDEX Pro lets you browse and trade tokenized stock markets with live price, liquidity, and quick-buy actions.

@@ -14,7 +14,7 @@ Perpetual futures and leverage carry a high risk of loss. Copy trading does not 
 
 Perpetuals on GDEX: pick a market, set leverage, place an order with take profit and stop loss. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/12Tv4pXdwcPqa8RppVcnpUmqJRS_NOGJq/preview" %}
+{% embed url="https://drive.google.com/file/d/1iBWLsjqoN6SmBfU_Y3g7lUllkIjhSHq1/preview" %}
 
 
 

@@ -9,7 +9,7 @@
 
 Bridge on GDEX: Native mode and Move USDC. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/1lQ5pJicuiWNAJVb40gkqWbtIcDrPozrD/preview" %}
+{% embed url="https://drive.google.com/file/d/1BdKOu-LUz9cO0LWF5R9XR7Bqlns9h2TF/preview" %}
 
 
 ## Bridge Functionality

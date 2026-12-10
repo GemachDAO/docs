@@ -9,7 +9,7 @@ navigation; earlier documentation called it Meme Scope.
 
 Trenches: New, Almost Bonded and Migrated feeds, with Quick Buy. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/1hpZKq4XZNoPJk5nl6VtRqoCjW8ltYZxo/preview" %}
+{% embed url="https://drive.google.com/file/d/1CpF3gyes5TmXCTMTBSJ8HT8i3HN0vYWq/preview" %}
 
 ## How Trenches works
 

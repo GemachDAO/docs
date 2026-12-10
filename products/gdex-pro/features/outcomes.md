@@ -38,4 +38,4 @@ Outcome trading is not available in Utah or Vietnam. Markets can still be viewed
 
 Outcomes after the November 2026 redesign. Recorded December 2026.
 
-{% embed url="https://drive.google.com/file/d/1KW-EeHu9WPhGNoHMNnYv8hz7Cnq18hMQ/preview" %}
+{% embed url="https://drive.google.com/file/d/1hJ17grmXydufGHuRItgPYA5BImErTTU9/preview" %}

@@ -10,7 +10,7 @@ The biggest stretch of releases since launch. If you have not opened GDEX in a f
 
 ### Watch: getting around (49 sec)
 
-{% embed url="https://drive.google.com/file/d/1Ak_Te_3E5cUxfnr91MHSltaCnBQVBo_A/preview" %}
+{% embed url="https://drive.google.com/file/d/1jQJ6L0UTrj_VSJDN6BLzlHQ3287ARstr/preview" %}
 
 ### Unified USDC
 

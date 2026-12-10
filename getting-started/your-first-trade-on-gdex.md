@@ -8,31 +8,31 @@
 Play these right on the page:
 
 ### Getting around
-{% embed url="https://drive.google.com/file/d/1Ak_Te_3E5cUxfnr91MHSltaCnBQVBo_A/preview" %}
+{% embed url="https://drive.google.com/file/d/1jQJ6L0UTrj_VSJDN6BLzlHQ3287ARstr/preview" %}
 
 ### Add funds
-{% embed url="https://drive.google.com/file/d/1YKl5XaT-e8pjgFPVTthrLU3ofUwP0Lz-/preview" %}
+{% embed url="https://drive.google.com/file/d/1Pf5N1gkbesdvnOR6iXOfQT0B5qSoyaSz/preview" %}
 
 ### Portfolio and Activity
-{% embed url="https://drive.google.com/file/d/1Tca0dgKzSwM7OLd2j8MfM8Wf7QIwmfSM/preview" %}
+{% embed url="https://drive.google.com/file/d/1YePgQWnd4ZaC-GWeC-Zi7b8LfTd81T2D/preview" %}
 
 ### Perpetuals
-{% embed url="https://drive.google.com/file/d/12Tv4pXdwcPqa8RppVcnpUmqJRS_NOGJq/preview" %}
+{% embed url="https://drive.google.com/file/d/1iBWLsjqoN6SmBfU_Y3g7lUllkIjhSHq1/preview" %}
 
 ### Trenches
-{% embed url="https://drive.google.com/file/d/1hpZKq4XZNoPJk5nl6VtRqoCjW8ltYZxo/preview" %}
+{% embed url="https://drive.google.com/file/d/1CpF3gyes5TmXCTMTBSJ8HT8i3HN0vYWq/preview" %}
 
 ### XStocks
-{% embed url="https://drive.google.com/file/d/1kGE7ug7F1tCBxc54Ok0lhZpR3VXx_JNL/preview" %}
+{% embed url="https://drive.google.com/file/d/1a_mSpTMjNqJRguucDTFpCgWblVtj7xY1/preview" %}
 
 ### Bridge
-{% embed url="https://drive.google.com/file/d/1lQ5pJicuiWNAJVb40gkqWbtIcDrPozrD/preview" %}
+{% embed url="https://drive.google.com/file/d/1BdKOu-LUz9cO0LWF5R9XR7Bqlns9h2TF/preview" %}
 
 ### Copy Trade
-{% embed url="https://drive.google.com/file/d/1L_5pXK5KIvYbDAyf0NIfS-5OYiwu91rs/preview" %}
+{% embed url="https://drive.google.com/file/d/13BquCrhgQ8FAd02B6FXFoh1EguLtti4B/preview" %}
 
 ### Outcomes
-{% embed url="https://drive.google.com/file/d/1KW-EeHu9WPhGNoHMNnYv8hz7Cnq18hMQ/preview" %}
+{% embed url="https://drive.google.com/file/d/1hJ17grmXydufGHuRItgPYA5BImErTTU9/preview" %}
 
 
 ## Step 1: Visit GDex Pro
