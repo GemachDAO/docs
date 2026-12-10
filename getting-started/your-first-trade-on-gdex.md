@@ -33,7 +33,7 @@ Play these right on the page:
 
 Open your browser and go to **[https://gdex.pro](https://gdex.pro)**.
 
-You'll land on the GDex Pro homepage. Take a moment to look around — you'll see the main navigation at the top (Discovery, Portfolio, Memescope, Bubble Map, Bridge, CopyTrade) and a connect wallet button in the top-right corner.
+You'll land on the GDex Pro homepage. Take a moment to look around — choose **Start Trading** to enter the app. Inside, the navigation at the top has five menus (Trade, Portfolio, Copy, Funds, More) and a **Connect to Trade** button in the top-right corner.
 
 <!-- Screenshot: GDex Pro homepage (https://gdex.pro) showing the full interface with the navigation bar and Connect Wallet button visible in the top-right corner -->
 
@@ -41,23 +41,18 @@ You'll land on the GDex Pro homepage. Take a moment to look around — you'll se
 
 ## Step 2: Connect Your Wallet
 
-Click the **"Connect Wallet"** button in the top-right corner of the page. A modal (pop-up window) will appear with wallet connection options.
+Click the **Connect to Trade** button in the top-right corner of the page. A modal (pop-up window) will appear with wallet connection options.
 
-<!-- Screenshot: The wallet connection modal on GDex Pro, showing the list of available wallet options including Web3Auth, MetaMask, Phantom, and others -->
+### Option A: New to crypto? Sign in with Google (recommended for beginners)
 
-### Option A: New to crypto? Use Web3Auth (recommended for beginners)
+1. In the modal, choose **Sign in with Google** and pick your Google account
+2. Choose **Create account**
+3. Confirm the prompt to finish setup. If Google asks twice, select the same email both times
 
-1. In the connection modal, select **Web3Auth**
-2. Choose **Google** or **Apple** as your sign-in method
-3. Complete the sign-in process in the pop-up window (just like logging into any other app)
-4. GDex Pro will automatically create a crypto wallet for you — no seed phrase required
+That's it. You're signed in.
 
-That's it! You're connected and ready to go.
-
-<!-- Screenshot: The Web3Auth social login options screen showing Google, Apple, and other social sign-in buttons -->
-
-{% hint style="success" %}
-**Web3Auth is the easiest way to get started.** Your wallet is secured using advanced cryptography and tied to your social account. You can always export your private key later if you want full self-custody.
+{% hint style="info" %}
+GDEX uses custodial trading wallets associated with your account. Deposits and trades use those wallets; connecting an external wallet to sign in does not mean your trading funds stay in that external wallet.
 {% endhint %}
 
 ### Option B: Already have a wallet? Connect it directly
@@ -77,20 +72,12 @@ For a full list of supported wallets and networks, see the [GDex Pro Getting Sta
 
 Before you can trade, you need some crypto in your wallet. GDex Pro gives you two easy options:
 
-### Option A: Buy crypto with Apple Pay (easiest for new users)
+### Option A: Buy crypto with a card (easiest for new users)
 
-GDex Pro supports direct crypto purchases using **Apple Pay** — no separate exchange account needed.
-
-1. Navigate to the purchase/fund section of GDex Pro
-2. Select the cryptocurrency you want to buy (USDC is a good starting point — it's always worth $1)
-3. Enter the amount in dollars
-4. Select **Apple Pay** as your payment method
-5. Confirm with Face ID, Touch ID, or your passcode
-6. Your crypto will appear in your wallet within moments
-
-<!-- Screenshot: The Apple Pay / fund wallet screen on GDex Pro showing the purchase interface with cryptocurrency selection and Apple Pay button -->
-
-For full details, see [Apple Pay Integration](../products/gdex-pro/integrations/apple-pay-integration.md).
+1. Open **Funds → Add funds** and choose **Card** (or **Bank**)
+2. Choose **Continue on Meld**. Meld is the payment provider
+3. On Meld, pick a payment method and review the fees, limits and delivery time
+4. Pay. Your purchase arrives in your GDex Pro wallet; follow it in **Funds → Activity**
 
 {% hint style="warning" %}
 **Always start small.** When you're learning, use an amount you're completely comfortable with — such as $10–$20. Never invest more than you can afford to lose, especially when you're just getting started.
@@ -100,7 +87,7 @@ For full details, see [Apple Pay Integration](../products/gdex-pro/integrations/
 
 If you already have crypto on another platform (Coinbase, Binance, another wallet, etc.):
 
-1. Copy your GDex Pro wallet address (visible in the top-right after connecting)
+1. Open **Funds → Add funds**, choose **Crypto transfer**, pick the network and copy your GDex Pro receiving address
 2. From your other platform, send crypto to that address
 3. Make sure you're sending on the **correct network** — sending ETH on Ethereum to a Solana address, for example, won't work
 4. Wait for the transaction to confirm (usually 10–60 seconds)
@@ -109,16 +96,15 @@ If you already have crypto on another platform (Coinbase, Binance, another walle
 
 ## Step 4: Explore the Interface
 
-Now that you're connected and funded, take a quick look at what GDex Pro can do. The main navigation sections are:
+Now that you're connected and funded, take a quick look at what GDex Pro can do. The navigation has five menus (on a phone they sit in a bottom bar):
 
-| Section | What it does |
-|---------|--------------|
-| **Discovery** | Find new token pairs, trending tokens, and trading opportunities |
-| **Portfolio** | See all your holdings across every connected wallet and chain |
-| **Memescope** | Browse and filter community-driven tokens and memecoins |
-| **Bubble Map** | Visualize tokens by market cap in an interactive bubble chart |
-| **Bridge** | Move tokens between different blockchains |
-| **CopyTrade** | Automatically copy the trades of successful traders |
+| Menu | What is in it |
+|------|---------------|
+| **Trade** | Discover, Trenches, Perpetuals, Outcomes, xStock, Bubble Map, Creator Coin |
+| **Portfolio** | Your holdings, your Unified USDC Balance and your trade history |
+| **Copy** | Copy Trade, your copy trade list and HL Copy Trade |
+| **Funds** | Add funds, Bridge, Transfer and the Activity Center |
+| **More** | Referrals, Settings, Help and Agents |
 
 <!-- Screenshot: The main GDex Pro dashboard/interface showing the top navigation bar with all section labels visible -->
 

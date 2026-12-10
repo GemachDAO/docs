@@ -6,74 +6,49 @@ This section will guide you through the initial steps to start using GDEX.pro, f
 
 ### Creating an Account
 
-GDEX.pro uses Web3 authentication methods, which means you don't need to create a traditional username and password. Instead, you'll connect using your cryptocurrency wallet or Web3Auth.
+You do not need a username and password. Choose **Start Trading** (or **Connect to Trade** inside the app) and either:
 
-### Connecting Your Wallet
+* **Sign in with Google**, or
+* **connect a wallet** — an EVM wallet such as MetaMask or WalletConnect, a Solana wallet such as Phantom, or a Sui wallet.
 
-To access all features of GDEX.pro, you'll need to connect your cryptocurrency wallet. GDEX.pro supports multiple wallet options:
+See [Signing In](integrations/web3auth-integration.md) for the full steps.
 
-#### Using Web3Auth
+{% hint style="info" %}
+GDEX uses custodial trading wallets associated with your account. Deposits and trades use those wallets; connecting an external wallet to sign in does not mean your trading funds stay in that external wallet. To trade, deposit into your GDEX trading wallet. Check the selected network and the deposit address before sending funds.
+{% endhint %}
 
-Web3Auth provides a seamless authentication experience, especially for users new to cryptocurrency:
+### Adding Funds
 
-1. Click the "Connect Wallet" button in the top-right corner of the GDEX.pro interface
-2. Select Web3Auth from the connection options
-3. Choose your preferred authentication method (Google, Apple, Facebook, etc.)
-4. Complete the authentication process
-5. Your wallet will be created/accessed automatically
-
-#### Using Cryptocurrency Wallets
-
-If you already have a cryptocurrency wallet, you can connect it directly
-
-
-
-Select your wallet type based on the network you want to use. GDEXpro
-
-To connect using your own wallet:
-
-1. Select a wallet based on the network you plan to use. For EVM-compatible networks like Ethereum, Base, BNB Smart Chain, Arbitrum and Optimism, use a wallet such as MetaMask or WalletConnect. For Solana, use a Solana wallet (e.g., Phantom). For the Sui network, use a Sui-compatible wallet. For emerging networks like Sonic or Berachain, use the native wallet recommended for those chains.
-2. Approve the connection request in your wallet application when prompted.
-3. Once approved, your wallet will be connected to GDEX.pro and you can begin using the platform.
+Open **Funds → Add funds**. You can receive USDC by crypto transfer, bridge in from another chain, move USDC between your GDEX network balances, or buy with a card or bank payment through Meld. See [Funds](features/funds.md).
 
 ### Navigating the Interface
 
-Once you've connected your wallet, you'll have access to all GDEX.pro features. The main navigation menu at the top of the screen includes:
+The navigation at the top of the screen has five menus. On a phone, the same destinations sit in a bottom bar and a **More** sheet.
 
-* **DISCOVERY**: Find new token pairs and opportunities
-* **PORTFOLIO**: Manage your crypto assets
-* **MEMESCOPE**: Access customized token feeds
-* **BUBBLE MAP**: Visualize token market caps
-* **BRIDGE**: Exchange crypto across blockchains
-* **COPYTRADE**: Copy successful traders' strategies
+| Menu | What is in it |
+| --- | --- |
+| **Trade** | Discover, Trenches, Perpetuals, Outcomes, xStock, Bubble Map, Creator Coin |
+| **Portfolio** | Portfolio, Trade History |
+| **Copy** | Copy Trade, Copy Trade List, HL Copy Trade |
+| **Funds** | Add funds, Bridge, Transfer, Activity |
+| **More** | Referrals, Settings, Help, Agents |
 
-#### Main Dashboard Elements
-
-After connecting your wallet, you'll see:
-
-* Your wallet address in the top-right corner
-* Your current balance
-* Navigation options for different features
-* Recent activity and notifications
+The header also shows the network selector, search and support chat.
 
 ### Making Your First Transaction
 
-#### Buying Cryptocurrency with Apple Pay
+#### Buying Cryptocurrency with a Card
 
-If you're new to cryptocurrency, you can easily purchase your first tokens using Apple Pay:
-
-1. Navigate to the purchasing section
-2. Select the cryptocurrency you wish to buy
-3. Enter the amount
-4. Choose Apple Pay as your payment method
-5. Confirm the transaction using Face ID, Touch ID, or your passcode
-6. Your purchased cryptocurrency will appear in your GDEX.pro wallet
+1. Open **Funds → Add funds** and choose **Card** (or **Bank**)
+2. Choose **Continue on Meld**
+3. On Meld, pick a payment method and review the fees, limits and delivery time
+4. Pay. The purchase arrives in your GDEX wallet, and you can follow it in **Funds → Activity**
 
 #### Using the Bridge Feature
 
 To exchange cryptocurrencies across different blockchains:
 
-1. Navigate to the BRIDGE section
+1. Open **Funds → Bridge**
 2. Select the source cryptocurrency (what you're sending)
 3. Select the destination cryptocurrency (what you want to receive)
 4. Enter the amount you wish to exchange
@@ -85,7 +60,7 @@ To exchange cryptocurrencies across different blockchains:
 
 To start copy trading:
 
-1. Navigate to the COPYTRADE section
+1. Open the **Copy** menu and choose **Copy Trade**
 2. Browse the list of available traders
 3. Review their performance metrics
 4. Click the "Copy trade" button next to your chosen trader

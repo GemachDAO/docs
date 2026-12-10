@@ -80,7 +80,7 @@ Short for "market capitalization" — the total value of all tokens in circulati
 ---
 
 **Memecoin**
-Community-driven tokens often inspired by internet culture, memes, or humor. They can be highly volatile — rising and falling very quickly. GDex Pro's [Memescope feature](../products/gdex-pro/features/meme-scope-feature.md) helps you monitor and filter memecoins.
+Community-driven tokens often inspired by internet culture, memes, or humor. They can be highly volatile — rising and falling very quickly. GDex Pro's [Trenches feature](../products/gdex-pro/features/meme-scope-feature.md) helps you monitor and filter memecoins.
 
 ---
 
@@ -150,7 +150,7 @@ The vision of a decentralized internet built on blockchain technology, where use
 ---
 
 **Web3Auth**
-An authentication system that lets you sign into Web3 apps using your existing Google or Apple account, automatically creating a wallet for you. GDex Pro uses Web3Auth to make onboarding easy for beginners.
+An authentication system that lets you sign into Web3 apps using a social account. GDex Pro no longer uses Web3Auth; it offers Sign in with Google or a connected wallet.
 
 ---
 

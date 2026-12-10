@@ -74,25 +74,24 @@ This section provides solutions to common issues you might encounter while using
 * Check that you're connected to the correct network
 * Try refreshing the page and attempting the purchase again
 
-### Web3Auth Issues
+### Sign-In Issues
 
-#### Problem: Unable to authenticate with Web3Auth
+#### Problem: Unable to sign in with Google
 
 **Solutions:**
 
-* Ensure you're using a supported authentication method
-* Check that your social login credentials are correct
+* Allow popups for gdex.pro, then try again
+* If you see "Google account mismatch", select the same Google email in both prompts
 * Clear your browser cache and cookies, then try again
-* Try using a different authentication method
 * Ensure you have a stable internet connection
 
-#### Problem: Lost access to Web3Auth wallet
+#### Problem: Signed in, but balances or history look out of date
 
 **Solutions:**
 
-* Try logging in with the same authentication method you used previously
-* If you set up multiple authentication methods, try each one
-* Contact support for assistance with recovery options
+* Sign out and sign in again to start a fresh session
+* If you switched wallets, make sure you are signed in with the wallet you expect
+* Contact support through the chat on any page
 
 ### Apple Pay Issues
 
@@ -142,8 +141,8 @@ This section provides solutions to common issues you might encounter while using
 
 **Solutions:**
 
-* If using Web3Auth, log in with the same authentication method you used previously
+* If you sign in with Google, sign in again with the same Google account
 * If using a cryptocurrency wallet, use your wallet's recovery process with your seed phrase
 * If you've lost access to both your authentication method and wallet, contact support for assistance
 
-Remember that cryptocurrency transactions are generally irreversible, and GDEX.pro operates on non-custodial principles. Always double-check transaction details before confirming and keep your wallet and authentication credentials secure.
+Remember that cryptocurrency transactions are generally irreversible, and that gDEX uses custodial trading wallets associated with your account. Deposits and trades use those wallets; connecting an external wallet to sign in does not mean your trading funds stay in that external wallet. Always double-check transaction details before confirming and keep your wallet and authentication credentials secure.

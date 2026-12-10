@@ -14,11 +14,15 @@ Bridge on GDEX Pro — send and receive across chains.
 
 ## Bridge Functionality
 
+{% hint style="info" %}
+**Updated December 2026.** Bridge now lives under **Funds → Bridge** and has two modes: **Native**, described below, and **Move USDC**, which moves USDC between networks (including Solana) with an optional gas top-up on arrival. The page shows your source balance and a **Max** button, enforces a minimum bridge amount, and flags an amount that is too large before you submit. Sonic, Fraxtal, Sui, Nibiru and Berachain are retired: they can be a source, never a destination. See [Funds](funds.md).
+{% endhint %}
+
 The Bridge feature on GDEX.pro allows you to exchange cryptocurrencies across different blockchains, providing a seamless cross-chain experience.
 
 ### Accessing the Bridge Feature
 
-The Bridge feature is accessible from the main navigation menu at the top of the GDEX.pro interface. Simply click on "BRIDGE" to access this feature.
+The Bridge feature is accessible from the main navigation menu at the top of the GDEX.pro interface. Open the **Funds** menu and choose **Bridge**.
 
 ### Understanding the Bridge Interface
 
